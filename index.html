@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- <div id="category-container"></div> -->
+    <div class="wrapper">
+
+        <h1>Quiz App</h1>
+        
+        <div class="questionsSelect">
+
+            <p>Difficulty</label>
+            <div class="selectParent">
+                <select class="selOptions" name="selOptions" id="selOptions">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+                <div class="abs">
+                    <div class="op"></div>
+                    <div><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-360 280-560h400L480-360Z"/></svg></div>
+                </div>
+            </div>
+
+            <p class="cat-label">Categories</label>
+            <div class="cat-container" id="category-container"></div>
+
+            <button class="nextBtnquesPage">Start Quiz</button>
+        </div>
+
+        <div class="selectedQues hide">
+            <!-- <p class="paraCat">Category</p> -->
+             <div class="thq">
+                <div class="questionNumbers theQuestion">
+                    <p class="QuestionNum"></p>
+                    <p id="theQuestion">What do sailors call the front of a boat?</p>
+                </div>
+                <div>
+                    <button class="answerParent answerParentJS">
+                        <p class="letter">A</p>
+                        <p class="answerPara"></p>
+                    </button>
+                    <button class="answerParent answerParentJS">
+                        <p class="letter">B</p>
+                        <p class="answerPara"></p>
+                    </button>
+                    <button class="answerParent answerParentJS">
+                        <p class="letter">C</p>
+                        <p class="answerPara"></p>
+                    </button>
+                    <button class="answerParent answerParentJS">
+                        <p class="letter">D</p>
+                        <p class="answerPara"></p>
+                    </button>
+                </div>
+
+                <div class="nxBa">
+                    <button class="baQs">Back</button>
+                    <button class="endQuiz">End Quiz</button>
+                    <button class="nxtQs">Next</button>
+                </div>
+            </div>
+
+
+            <div class="timerAques">
+                <div class="divTimer">
+                    <div class="time">
+                        <p id="timer">2:20</p>
+                    </div>
+                    <p class="remaining">Time Remaining</p>
+                </div>
+                <div class="quesCompleted">
+                    <button class="quiz-question-list">
+                        <p class="">Quiz Question List</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M480-360 280-560h400L480-360Z"/></svg>
+                    </button>
+                    <div class="quiz-question-num-parent">
+                        <!-- <p class="quiz-question-num">Quiz Question 1</p> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    <script src="main.js" type="module"></script>
+</body>
+</html>
